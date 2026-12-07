@@ -70,7 +70,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=24,20,12,6&height=3" width="100%">
 
-- 4+ years of hands-on experience delivering  Machine Learning (LR, SVM, Random Forest, XGBoost,SVM, Decision Trees,ARIMA, SARIMA, Timeserie,Forecasting,RL), Deep Learning (CNN, RNN, GANs, Transformers, YOLOv8),Neural Network,Computer Vision, NLP, Generative AI and Agentic AI solutions.
+- 5+ years of hands-on experience delivering  Machine Learning (LR, SVM, Random Forest, XGBoost,SVM, Decision Trees,ARIMA, SARIMA, Timeserie,Forecasting,RL), Deep Learning (CNN, RNN, GANs, Transformers, YOLOv8),Neural Network,Computer Vision, NLP, Generative AI and Agentic AI solutions.
   
 - Strong background in Computer Vision, NLP,Text Analytics,Generative AI ,Agentic AI systems and business value analysis.
   
@@ -154,7 +154,7 @@ LangSmith, LangChain Tools & Capabilities (Tool Calling, Memory Systems, Multi-A
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=24,20,12,6&height=3" width="100%">
 
 
-- # **Data Scientist( Agentic AI ,GeN AI , NLP, CV, DL, ML ) 4+YOE** | [![X(Twitter)](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/RatneshS16497)
+- # **Data Scientist( Agentic AI ,GeN AI , NLP, CV, DL, ML ) 5+YOE** | [![X(Twitter)](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/RatneshS16497)
   
 - ## **Master of Science in Computer Science: Artificial Intelligence and Machine Learning** ( https://woolf.university/id/3625948911 ) | https://woolf.university/ | https://x.com/WoolfUniversity , @WoolfUniversity , 📍San Francisco, California,USA & Address (548 Market St PMB 78990, San Francisco, CA 94104, USA ,Phone: +1 650-200-0788 ) | Direction-[📍 Get Directions](https://www.google.com/maps?sca_esv=6b1d8f50b92f85a4&sxsrf=AE3TifPQ7XE3vDet2pOVwjeibceYUiK9nQ:1764930305214&kgmid=/g/11j_00qqb_&shndl=30&shem=damc,lcuae,uaasie,shrtsdl&kgs=35af57b442bb2fb6&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=Ke-TVu4-gYWAMaN7si2tSauB&daddr=548+Market+St+PMB+78990,+San+Francisco,+CA+94104,+United+States)
 - [![Woolf University](https://img.shields.io/badge/MS_Degree_AI&ML_Woolf_University-4A90E2?style=for-the-badge&logo=university&logoColor=white)](https://woolf.university/id/3625948911)
