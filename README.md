@@ -350,7 +350,7 @@ Ratnesh Streamlit Profile - https://share.streamlit.io/user/ratnesh-181998
 ![License](https://img.shields.io/badge/License-Proprietary-red.svg)
 ![Copyright](https://img.shields.io/badge/Copyright-2026-blue.svg)
 
-**Copyright © 2026 Ratnesh Kumar. All Rights Reserved.**
+**Copyright © 2026 Ratnesh Kumar Singh All Rights Reserved.**
 
 This repository contains personal professional information, resume details, educational records, technical documentation, project references, and portfolio materials.
 
@@ -361,9 +361,6 @@ Unless explicitly stated otherwise:
 - You may not use personal portfolio materials, documents, images, or identity-related content without authorization.
 - Third-party trademarks, logos, libraries, and referenced resources remain the property of their respective owners.
 
-**For permissions or licensing inquiries:**
-
-Please contact: rattudacsit2021gate@gmail.com
 
 ---
 
