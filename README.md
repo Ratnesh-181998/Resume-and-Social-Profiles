@@ -361,6 +361,45 @@ Unless explicitly stated otherwise:
 - You may not use personal portfolio materials, documents, images, or identity-related content without authorization.
 - Third-party trademarks, logos, libraries, and referenced resources remain the property of their respective owners.
 
+---
+
+# 📄 LICENSE & COPYRIGHT
+
+<p align="left">
+  <img src="https://img.shields.io/badge/License-Proprietary-red.svg" />
+  <img src="https://img.shields.io/badge/Copyright-2026-blue.svg" />
+  <img src="https://img.shields.io/badge/All_Rights-Reserved-darkred.svg" />
+</p>
+
+**Copyright © 2026 Ratnesh Kumar. All Rights Reserved.**
+
+This repository and its contents are proprietary and protected by applicable intellectual property laws.
+
+### Terms & Conditions
+
+Unless explicitly authorized in writing by the copyright holder:
+
+- ❌ No unauthorized copying or reproduction.
+- ❌ No redistribution or republication.
+- ❌ No modification or creation of derivative works.
+- ❌ No commercial use or exploitation.
+- ❌ No unauthorized use of personal information, documents, images, or educational credentials.
+
+### Ownership
+
+All original content, including resume materials, professional profiles, technical documentation, portfolio content, and personally created resources, remains the intellectual property of Ratnesh Kumar, unless otherwise stated.
+
+Third-party software, libraries, trademarks, and resources remain the property of their respective owners and are subject to their individual licenses.
+
+### Permissions & Licensing
+
+For permission to use, reproduce, distribute, or otherwise utilize any content from this repository, obtain prior written authorization.
+
+**Contact:** rattudacsit2021gate@gmail.com
+
+---
+
+**Proprietary Software & Content | All Rights Reserved © 2026 Ratnesh Kumar Singh**
 
 ---
 
