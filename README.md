@@ -390,7 +390,7 @@ Third-party software, libraries, frameworks, trademarks, logos, and referenced r
 For permission to access, reproduce, distribute, modify, or commercially use any original content from this repository, prior written authorization from the copyright holder is required.
 
 **Copyright Holder:** Ratnesh Kumar Singh  
-**Contact:** rattudacsit2021gate@gmail.com
+
 
 ---
 
