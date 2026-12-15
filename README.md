@@ -344,23 +344,6 @@ Ratnesh Streamlit Profile - https://share.streamlit.io/user/ratnesh-181998
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=24,20,12,6&height=3" width="100%">
 
 ---
-
-# 📄 LICENSE & COPYRIGHT
-
-![License](https://img.shields.io/badge/License-Proprietary-red.svg)
-![Copyright](https://img.shields.io/badge/Copyright-2026-blue.svg)
-
-**Copyright © 2026 Ratnesh Kumar Singh All Rights Reserved.**
-
-This repository contains personal professional information, resume details, educational records, technical documentation, project references, and portfolio materials.
-
-Unless explicitly stated otherwise:
-
-- You may view this repository for informational and educational purposes.
-- You may not copy, reproduce, redistribute, or commercially exploit its original content without prior written permission.
-- You may not use personal portfolio materials, documents, images, or identity-related content without authorization.
-- Third-party trademarks, logos, libraries, and referenced resources remain the property of their respective owners.
-
 ---
 
 # 📄 LICENSE & COPYRIGHT
@@ -371,11 +354,13 @@ Unless explicitly stated otherwise:
   <img src="https://img.shields.io/badge/All_Rights-Reserved-darkred.svg" />
 </p>
 
-**Copyright © 2026 Ratnesh Kumar. All Rights Reserved.**
+**Copyright © 2026 Ratnesh Kumar Singh. All Rights Reserved.**
 
-This repository and its contents are proprietary and protected by applicable intellectual property laws.
+This repository and its contents are proprietary and protected by applicable intellectual property and copyright laws.
 
-### Terms & Conditions
+It contains personal professional information, resume details, educational records, technical documentation, project references, software projects, source code, and portfolio materials.
+
+### 🔒 Terms & Conditions
 
 Unless explicitly authorized in writing by the copyright holder:
 
@@ -384,33 +369,35 @@ Unless explicitly authorized in writing by the copyright holder:
 - ❌ No modification or creation of derivative works.
 - ❌ No commercial use or exploitation.
 - ❌ No unauthorized use of personal information, documents, images, or educational credentials.
+- ❌ No claiming ownership or authorship of original materials.
 
-### Ownership
+### © Intellectual Property Ownership
 
-All original content, including resume materials, professional profiles, technical documentation, portfolio content, and personally created resources, remains the intellectual property of Ratnesh Kumar, unless otherwise stated.
+All original content, including:
 
-Third-party software, libraries, trademarks, and resources remain the property of their respective owners and are subject to their individual licenses.
+- Professional resume and career-related information.
+- Educational records, certificates, and credentials.
+- AI/ML, Generative AI, Agentic AI, NLP, and Computer Vision projects.
+- Technical documentation, code, and project implementations.
+- Portfolio materials, images, and personally created resources.
 
-### Permissions & Licensing
+Remains the intellectual property of **Ratnesh Kumar Singh**, unless explicitly stated otherwise.
 
-For permission to use, reproduce, distribute, or otherwise utilize any content from this repository, obtain prior written authorization.
+Third-party software, libraries, frameworks, trademarks, logos, and referenced resources remain the property of their respective owners and are governed by their individual licenses and terms.
 
+### 📩 Permissions & Licensing
+
+For permission to access, reproduce, distribute, modify, or commercially use any original content from this repository, prior written authorization from the copyright holder is required.
+
+**Copyright Holder:** Ratnesh Kumar Singh  
 **Contact:** rattudacsit2021gate@gmail.com
-
 
 ---
 
-## 📄 LICENSE & COPYRIGHT
-
-![License](https://img.shields.io/badge/License-Proprietary-red.svg)
-
-**Copyright © 2026 Ratnesh Kumar. All Rights Reserved.**
-
-No copying, redistribution, modification, or commercial use
-without prior written permission.
-
-**Proprietary Software & Content | All Rights Reserved © 2026 Ratnesh Kumar Singh**
-
+<p align="center">
+  <b>PROPRIETARY CONTENT & MATERIALS</b><br>
+  All Rights Reserved © 2026 Ratnesh Kumar Singh
+</p>
 
 ---
 
