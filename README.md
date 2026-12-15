@@ -397,9 +397,20 @@ For permission to use, reproduce, distribute, or otherwise utilize any content f
 
 **Contact:** rattudacsit2021gate@gmail.com
 
+
 ---
 
+## 📄 LICENSE & COPYRIGHT
+
+![License](https://img.shields.io/badge/License-Proprietary-red.svg)
+
+**Copyright © 2026 Ratnesh Kumar. All Rights Reserved.**
+
+No copying, redistribution, modification, or commercial use
+without prior written permission.
+
 **Proprietary Software & Content | All Rights Reserved © 2026 Ratnesh Kumar Singh**
+
 
 ---
 
