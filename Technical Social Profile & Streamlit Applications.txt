@@ -317,6 +317,12 @@ https://realtime-telecom-data-pipeline-kafka-rqf9q28jaxeq56hflarcch.streamlit.ap
 https://realtime-data-pipeline-airflow-kafka-spark-cassandra-docker-7v.streamlit.app/
 
 
+############### Daily Post Linkdin ###################
+
+https://www.linkedin.com/in/alindnbrg/recent-activity/all/
+
+>>>>>>>>>>>
+
 
 
 
